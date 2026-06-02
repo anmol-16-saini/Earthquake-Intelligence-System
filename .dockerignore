@@ -1,0 +1,12 @@
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pkl
+*.egg-info/
+.git/
+.gitignore
+.env
+*.ipynb
+.DS_Store
+Thumbs.db
